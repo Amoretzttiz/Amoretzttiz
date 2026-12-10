@@ -14,7 +14,7 @@
   <text x="38" y="128" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">v1.89.0 · ghcr.io</text>
   <rect x="292" y="86" width="256" height="54" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="306" y="109" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">Sub Store</text>
-  <text x="306" y="128" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">v2.44.46 · docker.io</text>
+  <text x="306" y="128" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">v2.44.49 · docker.io</text>
   <rect x="560" y="86" width="256" height="54" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="574" y="109" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">changedetection.io</text>
   <text x="574" y="128" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">v0.71.1 · ghcr.io</text>

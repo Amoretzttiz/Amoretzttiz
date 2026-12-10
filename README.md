@@ -45,6 +45,6 @@
 
 <p align="center">
   <samp>
-    <a href="https://github.com/amoretzttiz-lzc/calends-lazycat">Calends <code>v1.89.0</code></a> · <a href="https://github.com/amoretzttiz-lzc/sub-store-lazycat">Sub Store <code>v2.44.46</code></a> · <a href="https://github.com/amoretzttiz-lzc/changedetection-lazycat">changedetection.io <code>v0.71.1</code></a> · <a href="https://github.com/amoretzttiz-lzc/readeck-lazycat">Readeck <code>v0.23.6</code></a> · <a href="https://github.com/amoretzttiz-lzc/ignis-lazycat">Ignis <code>v0.9.1</code></a> · <a href="https://github.com/amoretzttiz-lzc/dstatus-lazycat">DStatus <code>v2.26.12</code></a>
+    <a href="https://github.com/amoretzttiz-lzc/calends-lazycat">Calends <code>v1.89.0</code></a> · <a href="https://github.com/amoretzttiz-lzc/sub-store-lazycat">Sub Store <code>v2.44.49</code></a> · <a href="https://github.com/amoretzttiz-lzc/changedetection-lazycat">changedetection.io <code>v0.71.1</code></a> · <a href="https://github.com/amoretzttiz-lzc/readeck-lazycat">Readeck <code>v0.23.6</code></a> · <a href="https://github.com/amoretzttiz-lzc/ignis-lazycat">Ignis <code>v0.9.1</code></a> · <a href="https://github.com/amoretzttiz-lzc/dstatus-lazycat">DStatus <code>v2.26.12</code></a>
   </samp>
 </p>
